@@ -4,11 +4,11 @@
   "type": "module",
   "private": true,
   "devDependencies": {
-    "@shopify/prettier-plugin-liquid": "^1.10.0",
-    "@types/bun": "latest",
-    "prettier": "^3.8.1"
+    "@shopify/prettier-plugin-liquid": "^1.11.7",
+    "@types/bun": "^1.4.5",
+    "prettier": "^3.10.1"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^7.0.2"
   }
 }
